@@ -1,1 +1,1 @@
-This is for the Hollings project :)
+This repository houses the code and figures from my NOAA Hollings project at the Northeast Fisheries Science Center studying changes to phytoplankton phenology along the Northeast U.S. Continental Shelf (NES). The project focuses on averages over 5 subregions of the NES: Gulf of Maine West, Gulf of Maine East, Georges Bank, Middle Atlantic Bight North, Middle Atlantic Bight South. There are 30 bloom metrics calculated and their visualizations are saved in this repository.
